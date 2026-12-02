@@ -23,8 +23,15 @@ The model uses simple annual interest with the course ACT/360 convention and inc
 ## Files
 
 - `spec.md` — Stage 2 model specification defining inputs, workbook architecture, calculation logic, assumptions, sensitivity analysis, outputs, and validation rules.
-- `model.xlsx` — Stage 3 Excel implementation of the specification. This file does not exist until the specification is complete and committed.
+- `model.xlsx` — Stage 3 Excel implementation of the specification. 
 
 ## Current Status
 
-Stage 2 specification drafted, independently reviewed with AI, revised, and committed. Market-dependent placeholder inputs will be replaced with sourced and timestamped observations during Stage 4.
+Project complete through Stage 5. The FX hedging model has been built, populated with sourced market data, independently validated, and used to support the final hedge recommendation.
+
+## Final Artifacts
+
+- [Model Specification](spec.md)
+- [Excel Model](model.xlsx)
+- [Stage 5 Validation Analysis](../../analysis/2026-11-25-payroll-software-validation-analysis.md)
+- [Stage 5 Hedge Decision Memo](../../docs/decisions/2026-11-25-payroll-software-hedge-decision-memo.md)
