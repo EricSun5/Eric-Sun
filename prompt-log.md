@@ -108,7 +108,16 @@ Modified and accepted. Final FX Hedging Lab confirmation remains a manual browse
 **Tool:** ChatGPT
 
 **What I asked:**  
-In a fresh conversation, I provided only `capabilities/fx-hedging/spec.md` and `data/2026-10-27-payroll-software-market-data-memo.md`. I asked the LLM to independently perform the complete hedge analysis, show supporting calculations, identify assumptions or ambiguities, and recommend a strategy.
+
+> Using only the two documents I provided, independently perform the complete FX hedge analysis described by the specification.
+>
+> Compute the forward hedge, money-market hedge, EUR put, EUR call comparison, and unhedged results across the required sensitivity range.
+>
+> Show the calculations needed to support your results and recommend one hedging strategy for the CFO.
+>
+> If anything in the documents is ambiguous or requires an assumption, clearly state what you had to assume.
+>
+> Do not use any information other than the two documents I provided.
 
 **What the AI produced:**  
 The fresh LLM independently calculated the forward, three-step money-market hedge, EUR put, EUR call comparison, unhedged sensitivity outcomes, covered-interest-parity diagnostic, break-even rates, and a CFO recommendation.
