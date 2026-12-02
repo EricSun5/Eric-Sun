@@ -12,6 +12,18 @@ status: committed
 
 A fresh LLM conversation was provided exactly two documents: `capabilities/fx-hedging/spec.md` and `data/2026-10-27-payroll-software-market-data-memo.md`. No workbook, prior project conversation, professor feedback, or other project files were provided. The LLM was asked to independently compute the complete hedge analysis, show supporting calculations, identify assumptions or ambiguities, and recommend a strategy.
 
+### Exact Prompt Sent
+
+> Using only the two documents I provided, independently perform the complete FX hedge analysis described by the specification.
+>
+> Compute the forward hedge, money-market hedge, EUR put, EUR call comparison, and unhedged results across the required sensitivity range.
+>
+> Show the calculations needed to support your results and recommend one hedging strategy for the CFO.
+>
+> If anything in the documents is ambiguous or requires an assumption, clearly state what you had to assume.
+>
+> Do not use any information other than the two documents I provided.
+
 The raw response is preserved unchanged in Appendix A.
 
 ## 2. Independent LLM vs. Workbook Comparison
