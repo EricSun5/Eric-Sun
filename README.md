@@ -17,4 +17,18 @@ Shidler College of Business
 - Technology
 - Financial Analysis
 
+## FX Hedging — Payroll Software
+
+This project analyzes a EUR 4.3 million receivable for a U.S. payroll-software company and compares a forward hedge, money-market hedge, EUR put option, unhedged exposure, and a EUR call comparison. The project includes model design, an Excel financial model, sourced market data, independent validation, and a final CFO recommendation.
+
+### Project Artifacts
+
+- [Stage 1 — Executive Brief](docs/briefs/2026-10-23-payroll-software-hedge-brief.md)
+- [Stage 2 — Model Specification](capabilities/fx-hedging/spec.md)
+- [Stage 3 — Excel Model](capabilities/fx-hedging/model.xlsx)
+- [Stage 3 — Build Audit](analysis/2026-10-27-payroll-software-build-audit-analysis.md)
+- [Stage 4 — Market Data Memo](data/2026-10-27-payroll-software-market-data-memo.md)
+- [Stage 5 — Validation Analysis](analysis/2026-11-25-payroll-software-validation-analysis.md)
+- [Stage 5 — Hedge Decision Memo](docs/decisions/2026-11-25-payroll-software-hedge-decision-memo.md)
+
 Drafted with help from ChatGPT (OpenAI, 2026); reviewed and edited by me.
