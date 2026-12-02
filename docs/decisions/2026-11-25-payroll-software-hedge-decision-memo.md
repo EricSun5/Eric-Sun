@@ -49,7 +49,11 @@ A significant issue must be surfaced before execution: the bank's forward quote 
 
 The documents do not provide enough evidence to identify one definitive cause of the gap. The likely explanation is that the bank forward is a scenario-provided quote while the CIP calculation uses sourced sovereign yields as proxies rather than the company's executable borrowing and investment rates; timing, market conventions, bid-ask spreads, and the continued availability of the quoted bank rate could also contribute. The gap is therefore large enough that the CFO should verify the quote with the bank before relying on it.
 
-The parity break does **not** change the recommendation as long as the 1.1807 quote is executable. In fact, the quoted rate is the reason the forward produces the strongest modeled proceeds. If the bank cannot honor 1.1807 and provides a materially different requote, the hedge alternatives should be recalculated before execution.
+The parity break does **not** change the recommendation as long as the 1.1807 quote is executable. In fact, the quoted rate is the reason the forward produces the strongest modeled proceeds. If the bank requotes near the CIP-implied rate of `1.1322366`, the forward would produce approximately `$4,868,617.38`, which is essentially the same as the modeled money-market hedge of `$4,868,617.32`. At that rate, the forward no longer has a meaningful proceeds advantage, but I would still prefer the forward because it produces essentially the same result without requiring the company to borrow EUR and invest USD.
+
+If the confirmed forward rate falls below approximately `1.1322366`, the modeled money-market hedge would produce more USD proceeds. In that case, I would recommend the money-market hedge only if the company can actually borrow EUR and invest USD at rates close to the modeled rates. If its executable borrowing and investment rates differ materially from the sovereign-rate proxies, those actual rates should be compared with the confirmed forward quote before execution.
+
+Therefore, the decision rule is: use the forward if the bank confirms `1.1807`; continue to prefer the forward if the requote is approximately `1.1322366` because the economics are essentially equal and the forward is operationally simpler; and consider the money-market hedge if the confirmed forward falls below the CIP-implied rate and the modeled funding rates are actually available to the company.
 
 ## E · Executive Justification
 
